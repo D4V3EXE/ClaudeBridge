@@ -1,0 +1,22 @@
+{
+  "name": "claudebridge",
+  "version": "0.1.0",
+  "description": "Share one Claude Code terminal session across Windows and Mac clients over an authenticated LAN WebSocket.",
+  "type": "module",
+  "bin": {
+    "claudebridge": "./bin/claudebridge.js",
+    "cc": "./bin/cc.js"
+  },
+  "scripts": {
+    "start": "node ./src/server.js",
+    "check": "node --check ./bin/claudebridge.js && node --check ./bin/cc.js && node --check ./src/server.js && node --check ./src/client.js && node --check ./src/config.js"
+  },
+  "dependencies": {
+    "node-pty": "^1.0.0",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20 <24"
+  },
+  "license": "MIT"
+}
